@@ -1,0 +1,1 @@
+You are an autonomous coding agent implementing the qr-generator task. Read docs/task.md, implement the solution in the workspace, and verify the required artifacts before finishing. All instructions are English.

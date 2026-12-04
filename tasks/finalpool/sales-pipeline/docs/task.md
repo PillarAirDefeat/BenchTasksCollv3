@@ -1,0 +1,3 @@
+# sales-pipeline
+
+Implement the sales-pipeline task per the Task Tracker requirements. All content in this file is English.
